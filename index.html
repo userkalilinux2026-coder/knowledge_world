@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Website information -->
+    <meta charset="UTF-8">
+
+    <!-- Mobile responsive support -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website description -->
+    <meta name="description" content="Knowledge World - Free Online Encyclopedia">
+
+    <!-- Browser tab title -->
+    <title>Knowledge World - Online Encyclopedia</title>
+
+    <!-- CSS file connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body  contextmenu="return false">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="header-left">
+
+            <div class="menu-icon">☰</div>
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🌐</span>
+
+                <div>
+                    <h2>Knowledge World</h2>
+                    <small>The Free Encyclopedia</small>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Search bar -->
+
+        <form class="search-form" id="search-form">
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search Knowledge World..."
+                aria-label="Search articles"
+            >
+
+            <button type="submit">Search</button>
+
+        </form>
+
+        <!-- User navigation -->
+
+        <div class="header-actions">
+
+            <a href="#about">About</a>
+
+            <a href="#contact">Contact</a>
+
+            <button class="login-btn" type="button">
+                Log in
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN LAYOUT ================= -->
+
+    <div class="page-layout">
+
+
+        <!-- LEFT SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h3>Contents</h3>
+
+            <nav>
+
+                <ul>
+
+                    <li>
+                        <a href="#home">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="#featured">Featured Articles</a>
+                    </li>
+
+                    <li>
+                        <a href="#categories">Categories</a>
+                    </li>
+
+                    <li>
+                        <a href="#history">History</a>
+                    </li>
+
+                    <li>
+                        <a href="#science">Science</a>
+                    </li>
+
+                    <li>
+                        <a href="#technology">Technology</a>
+                    </li>
+
+                    <li>
+                        <a href="#about">About Us</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main-content" id="home">
+
+
+            <!-- Welcome section -->
+
+            <section class="welcome-section">
+
+                <p class="welcome-label">
+                    WELCOME TO KNOWLEDGE WORLD
+                </p>
+
+                <h1>
+                    Explore the World of Knowledge
+                </h1>
+
+                <p>
+                    Discover information about science, history,
+                    technology, nature and much more.
+                </p>
+
+            </section>
+
+
+            <!-- Featured articles -->
+
+            <section class="featured-section" id="featured">
+
+                <h2>Featured Articles</h2>
+
+                <p class="section-description">
+                    Discover interesting topics from around the world.
+                </p>
+
+
+                <div class="article-grid">
+
+
+                    <!-- Article 1 -->
+
+                    <article class="article-card">
+
+                        <div class="article-image">
+                            🌍
+                        </div>
+
+                        <div class="article-info">
+
+                            <h3>Planet Earth</h3>
+
+                            <p>
+                                Learn about our planet, its environment,
+                                oceans and continents.
+                            </p>
+
+                            <a href="#earth">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Article 2 -->
+
+                    <article class="article-card">
+
+                        <div class="article-image">
+                            🔬
+                        </div>
+
+                        <div class="article-info">
+
+                            <h3>Science</h3>
+
+                            <p>
+                                Explore scientific discoveries,
+                                experiments and inventions.
+                            </p>
+
+                            <a href="#science">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Article 3 -->
+
+                    <article class="article-card">
+
+                        <div class="article-image">
+                            💻
+                        </div>
+
+                        <div class="article-info">
+
+                            <h3>Technology</h3>
+
+                            <p>
+                                Discover computers, artificial
+                                intelligence and modern technology.
+                            </p>
+
+                            <a href="#technology">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+
+            <!-- Categories section -->
+
+            <section class="categories-section" id="categories">
+
+                <h2>Explore Categories</h2>
+
+                <div class="category-grid">
+
+                    <a href="#history" class="category-card">
+                        <span>📚</span>
+                        <h3>History</h3>
+                    </a>
+
+                    <a href="#science" class="category-card">
+                        <span>🔬</span>
+                        <h3>Science</h3>
+                    </a>
+
+                    <a href="#technology" class="category-card">
+                        <span>💻</span>
+                        <h3>Technology</h3>
+                    </a>
+
+                    <a href="#nature" class="category-card">
+                        <span>🌳</span>
+                        <h3>Nature</h3>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- Sample article sections -->
+
+            <section class="information-section" id="history">
+
+                <h2>History</h2>
+
+                <p>
+                    History is the study of past events, people,
+                    civilizations and societies.
+                </p>
+
+            </section>
+
+
+            <section class="information-section" id="science">
+
+                <h2>Science</h2>
+
+                <p>
+                    Science is the systematic study of the natural
+                    world through observation and experiments.
+                </p>
+
+            </section>
+
+
+            <section class="information-section" id="technology">
+
+                <h2>Technology</h2>
+
+                <p>
+                    Technology involves tools, systems and methods
+                    developed to solve problems and improve life.
+                </p>
+
+            </section>
+
+
+            <section class="information-section" id="earth">
+
+                <h2>Planet Earth</h2>
+
+                <p>
+                    Earth is the third planet from the Sun and
+                    the home of millions of living species.
+                </p>
+
+            </section>
+
+
+            <section class="information-section" id="nature">
+
+                <h2>Nature</h2>
+
+                <p>
+                    Nature includes plants, animals, ecosystems,
+                    mountains, rivers and oceans.
+                </p>
+
+            </section>
+
+
+            <!-- About section -->
+
+            <section class="information-section" id="about">
+
+                <h2>About Knowledge World</h2>
+
+                <p>
+                    Knowledge World is an educational encyclopedia
+                    project created to make information easy to explore.
+                </p>
+
+            </section>
+
+
+            <!-- Contact section -->
+
+            <section class="information-section" id="contact">
+
+                <h2>Contact Us</h2>
+
+                <p>
+                    For questions and suggestions, contact our team.
+                </p>
+
+                <p>
+                    Email: contact@example.com
+                </p>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Knowledge World.
+            Educational Encyclopedia Project.
+        </p>
+
+        <p>
+            Free Knowledge for Everyone.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript file connection -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
